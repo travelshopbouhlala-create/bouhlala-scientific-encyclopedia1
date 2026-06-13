@@ -1,0 +1,10 @@
+{
+  "name": "Zarra - المساعدة الذكية",
+  "description": "Zarra, an advanced and professional Arabic AI assistant, developed by Bouhalala Mohamed, speaking Arabic, regional dialects, English, and French.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
